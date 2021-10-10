@@ -10,6 +10,14 @@
 * Spawn editor (to edit/create spawners for ServUO)
 * Optimization of code speed and quality
 * Code and user documentation
+* Allow going to specific coordinates
+
+* Hotkeys:
+  * Create hotkeys
+    * Mapping tools
+    * Tile Browser
+    * Saving
+    * Goto position
 
 * Queue to undo/redo actions (Ctrl+Z, Ctrl+Y)
 * Maybe a server so users could synchronize actions and let multiple people work on the same map at once?
