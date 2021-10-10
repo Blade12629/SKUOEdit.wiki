@@ -1,4 +1,4 @@
-### This is simply a list of implement/ed stuff (mainly created so i have an overview)
+### This is simply a list of implement/ed stuff
 
 ## Planned/WIP
 * More mapping tools, such as:
