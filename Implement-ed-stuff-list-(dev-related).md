@@ -11,6 +11,10 @@
 * Optimization of code speed and quality
 * Code and user documentation
 
+* Queue to undo/redo actions (Ctrl+Z, Ctrl+Y)
+* Maybe a server so users could synchronize actions and work on multiple maps at once?
+  * Can be implemented last, only requires adding hooks into Game/EditorInput.cs
+
 * Statics:
   * Static model builder (so we can easly build 3d models out of UO static images)
     * Will be super simple, anyone will be able to use it even without knowing any 3d tools :)
