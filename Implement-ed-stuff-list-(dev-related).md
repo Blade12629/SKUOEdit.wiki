@@ -11,6 +11,14 @@
 * Optimization of code speed and quality
 * Code and user documentation
 
+* Statics:
+  * Static model builder (so we can easly build 3d models out of UO static images)
+    * Will be super simple, anyone will be able to use it even without knowing any 3d tools :)
+  * Loading of statics
+  * Figuring out an efficient way to spawn statics without using one gameobject per static
+    * Idea: create one mesh per X*X area, cache static positions with vertex index start
+
+
 ## Implemented
 
 * Map related:
