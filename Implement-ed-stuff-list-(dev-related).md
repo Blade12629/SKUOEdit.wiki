@@ -22,6 +22,8 @@
   * Figuring out an efficient way to spawn statics without using one gameobject per static
     * Idea: create one mesh per X*X area, cache static positions with vertex index start
 
+* I think there is no need to increase or lower the size of the currently rendered area, so we will leave it as it is
+  * This does not affect the rendered map size (you can even go with a mapsize of 8x8) (currently rendered size is 32 * 32 * 3)
 
 ## Implemented
 
