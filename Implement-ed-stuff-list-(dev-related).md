@@ -1,0 +1,40 @@
+### This is simply a list for me of implement/ed stuff
+
+## Planned/WIP
+* More mapping tools, such as:
+  * Randomized tileid brush
+  * Randomized height brush
+  * User-defined brushes
+* Allow resizing of current selection area size
+
+## Implemented
+
+* Map related:
+  * Loading/saving
+    * UOP
+    * MUL
+  * Convert (load) map from image
+    * BMP
+  * Unloading current map
+  * Generating maps from scratch
+
+* Map modding related:
+  * Change tile/point heights
+  * Change tile id's
+
+* Rendering related:
+  * Map grid
+  * Rendering of currently selected tile
+
+* Control related:
+  * Camera rotation + movement
+  * Speedup camera movement by holding left shift
+
+* UI Related:
+  * Tilebrowser
+  * Minimap
+  * FPS display
+  * X/Z position display
+  * Modify current tool height value
+  * Modify current tool tileid
+---
