@@ -12,7 +12,7 @@
 * Code and user documentation
 
 * Queue to undo/redo actions (Ctrl+Z, Ctrl+Y)
-* Maybe a server so users could synchronize actions and work on multiple maps at once?
+* Maybe a server so users could synchronize actions and let multiple people work on the same map at once?
   * Can be implemented last, only requires adding hooks into Game/EditorInput.cs
 
 * Statics:
