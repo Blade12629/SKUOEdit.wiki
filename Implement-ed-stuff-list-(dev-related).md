@@ -6,6 +6,10 @@
   * Randomized height brush
   * User-defined brushes
 * Allow resizing of current selection area size
+* Region editor (to edit/create regions for ServUO)
+* Spawn editor (to edit/create spawners for ServUO)
+* Optimization of code speed and quality
+* Code and user documentation
 
 ## Implemented
 
