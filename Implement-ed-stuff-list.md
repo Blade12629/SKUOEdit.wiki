@@ -31,18 +31,19 @@
     * Idea: create one mesh per X*X area, cache static positions with vertex index start
 
 * I think there is no need to increase or lower the size of the currently rendered area, so will will leave it as it is
-  * This does not affect the rendered map size (you can even go with a mapsize of 8x8) (currently rendered size is 32 * 32 * 3)
+  * This does not affect the map size (you can even go with a mapsize of 8x8) (currently rendered size is 32 * 32 * 3)
 
 ## Implemented
 
 * Map related:
+  * Support of any map sizes dividable by 8 (e.g.:  8x8, 8x32, 32x8, 8192x8096, 4068x7552 etc.)
   * Loading/saving
     * UOP
     * MUL
   * Convert (load) map from image
     * BMP
   * Unloading current map
-  * Generating maps from scratch
+  * Generating maps from scratch of any size
 
 * Map modding related:
   * Change tile/point heights
