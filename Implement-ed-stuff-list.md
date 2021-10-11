@@ -62,6 +62,7 @@
   * Minimap
   * FPS display
   * X/Z position display
+  * Map modding toolsw
   * Modify current tool height value
   * Modify current tool tileid
 ---
