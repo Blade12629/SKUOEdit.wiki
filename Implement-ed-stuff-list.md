@@ -8,8 +8,6 @@
 * Allow resizing of current selection area size
 * Region editor (to edit/create regions for ServUO)
 * Spawn editor (to edit/create spawners for ServUO)
-* Optimization of code speed and quality
-* Code and user documentation
 * Allow going to specific coordinates
 
 * Hotkeys:
@@ -20,8 +18,6 @@
     * Goto position
 
 * Queue to undo/redo actions (Ctrl+Z, Ctrl+Y)
-* Maybe a server so users could synchronize actions and let multiple people work on the same map at once?
-  * Can be implemented last, only requires adding hooks into Game/EditorInput.cs
 
 * Statics:
   * Static model builder (so we can easly build 3d models out of UO static images)
