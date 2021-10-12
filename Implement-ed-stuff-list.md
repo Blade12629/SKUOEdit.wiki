@@ -17,8 +17,6 @@
     * Saving
     * Goto position
 
-* Queue to undo/redo actions (Ctrl+Z, Ctrl+Y)
-
 * Statics:
   * Static model builder (so we can easly build 3d models out of UO static images)
     * Will be super simple, anyone will be able to use it even without knowing any 3d tools :)
@@ -44,6 +42,7 @@
 * Map modding related:
   * Change tile/point heights
   * Change tile id's
+  * Queue to undo/redo actions (Ctrl+Z, Ctrl+Y)
 
 * Rendering related:
   * Map grid
