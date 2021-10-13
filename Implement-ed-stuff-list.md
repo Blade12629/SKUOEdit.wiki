@@ -5,7 +5,6 @@
   * Randomized tileid brush
   * Randomized height brush
   * User-defined brushes
-* Allow resizing of current selection area size
 * Region editor (to edit/create regions for ServUO)
 * Spawn editor (to edit/create spawners for ServUO)
 * Allow going to specific coordinates
@@ -43,6 +42,7 @@
   * Change tile/point heights
   * Change tile id's
   * Queue to undo/redo actions (Ctrl+Z, Ctrl+Y)
+  * Resizing of current selection area size
 
 * Rendering related:
   * Map grid
