@@ -21,7 +21,7 @@
 
 # Emulators
 - ServUO: Currently saving the mapfile in uop format won't work well with ServUO however .mul format works just fine
-  - Having both the .mul and .uop file in the map folder works aswell :)
+  - Having both the .mul and .uop file in the game client folder works aswell :)
 
 # Clients
 - Only tested with ClassicUO, any other client might not work
