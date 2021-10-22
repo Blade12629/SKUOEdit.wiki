@@ -1,5 +1,5 @@
 Feel free to join the discord server for the project: https://discord.gg/J4WqYrYhYV
-
+---
 1. Start the editor, once started it will create the config file and close itself
 2. Edit the config file and setup the paths
     - For the TileAtlas files you can choose whatever filepath you want, doesn't matter
