@@ -52,7 +52,7 @@
   * Modify current tool tileid
 
 * Statics:
-  * Party implemented, no checks to disable or enable it yet
+  * There are quite some statics already available but much more will come over time, pretty tedious process so it will take time, help is appreciated there
 
 ## Preview Img (10.10.2021)
 ![](https://cdn.discordapp.com/attachments/791095340916277249/896663449432629298/unknown.png)
