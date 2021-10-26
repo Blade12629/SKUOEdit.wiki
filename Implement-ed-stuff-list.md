@@ -16,16 +16,6 @@
     * Saving
     * Goto position
 
-* Statics:
-  * Static model builder (so we can easly build 3d models out of UO static images)
-    * Will be super simple, anyone will be able to use it even without knowing any 3d tools :)
-  * Loading of statics
-  * Figuring out an efficient way to spawn statics without using one gameobject per static
-    * Idea: create one mesh per X*X area, cache static positions with vertex index start
-
-* I think there is no need to increase or lower the size of the currently rendered area, so will will leave it as it is
-  * This does not affect the map size (you can even go with a mapsize of 8x8) (currently rendered size is 32 * 32 * 3)
-
 ## Implemented
 
 * Map related:
@@ -60,6 +50,9 @@
   * Map modding toolsw
   * Modify current tool height value
   * Modify current tool tileid
+
+* Statics:
+  * Party implemented, no checks to disable or enable it yet
 
 ## Preview Img (10.10.2021)
 ![](https://cdn.discordapp.com/attachments/791095340916277249/896663449432629298/unknown.png)
