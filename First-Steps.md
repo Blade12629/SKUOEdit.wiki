@@ -1,4 +1,6 @@
 Feel free to join the discord server for the project: https://discord.gg/J4WqYrYhYV
+
+Due to me having almost no time available for around the next 2 years this project will be having very slow progress or no progress at all, sry y'all
 ---
 1. Start the editor, once started it will create the config file and close itself
 2. Edit the config file and setup the paths
